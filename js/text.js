@@ -175,7 +175,7 @@ export function getInvalidMessage(generation) {
     return 'Game name may only include letters, number, and the following special characters: ' + characters.join(', ');
 }
 
-export function getTextOriginX(totalWidth, generation) {
+export function getTextOriginX(totalWidth, generation, generationInformmation) {
     switch (generationInformation[generation].text_alignment) {
         default:
         case 'center':

@@ -638,7 +638,7 @@ function drawText(text, generation) {
         Promise.all(characters).then((images) => {
             const totalWidth = getTextWidth(text, generation);
 
-            let x = getTextOriginX(totalWidth, generation);
+            let x = getTextOriginX(totalWidth, generation, generationInformation);
 
             for (const char of images) {
                 if (char === null) {
